@@ -1,5 +1,5 @@
 // Open After Midnight — submission for u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf.
-// A tabby baker at the oven while scarf-wearing cats wait their turn.
+// A tabby baker tends the oven as scarf-wearing cats queue for warm treats.
 import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
