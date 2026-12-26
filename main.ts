@@ -1,12 +1,12 @@
-// Open After Midnight — entry for u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf.
-// Tabby baker pulling gingerbread from the oven, cats queuing in scarves.
+// Open After Midnight — submission for u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf.
+// A tabby baker at the oven, scarf-wearing cats waiting their turn.
 import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-// entry.png ships beside this file at exactly 1024x1024 and under
-// the kit's 1 MiB gate; it is copied byte for byte so the judge
-// sees the picture exactly as I checked it.
+// entry.png sits next to this file at exactly 1024x1024 and below
+// the kit's 1 MiB limit; copying it unchanged means the judge
+// receives the image precisely as checked here.
 const here = dirname(fileURLToPath(import.meta.url));
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const picture = join(here, 'entry.png');

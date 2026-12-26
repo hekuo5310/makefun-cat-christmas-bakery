@@ -2,7 +2,7 @@
 
 [![make.fun · u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf](https://make.fun/badge/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf.svg)](https://make.fun/bounty/u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf)
 
-My entry for the make.fun bounty **Open After Midnight** (u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf), deadline 2026-12-26 17:05 Asia/Shanghai, $2 pool, 1 places paid.
+This repository holds my submission for the make.fun bounty **Open After Midnight** (u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf), closing 2026-12-26 17:05 Asia/Shanghai, with a $2 pool across 1 paid place.
 
 > Tabby baker pulling gingerbread from the oven, cats queuing in scarves.
 
